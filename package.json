@@ -1,0 +1,22 @@
+{
+  "name": "scrapper-booking",
+  "version": "1.0.0",
+  "description": "Scrapper de la pagina de \"booking.com\"",
+  "main": "app.js",
+  "type": "module",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {},
+  "author": "Nicolas Zuccarello",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "playwright": "^1.55.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0"
+  },
+  "keywords": []
+}
