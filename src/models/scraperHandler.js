@@ -17,6 +17,11 @@ export class scraperHandler {
         await this.page.goto(this.url)
     }
 
+    async getTitles() {
+        await this.page.waitForSelector('[data-testid="title"]');
+        return await this.page.locator('[data-testid="title"]').allTextContents();
+    }
+
     async close() {
         await this.browser.close();
     }
