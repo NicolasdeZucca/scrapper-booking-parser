@@ -20,7 +20,7 @@ export async function getData() {
     let numberRooms = await ask('Numero de habitaciones: ');
     let numberChildren = await ask('Numero de menores: ');
 
-    return [destination, checkin, checkout, numberPeople, numberRooms, numberChildren];
+    return { destination, checkin, checkout, numberPeople, numberRooms, numberChildren };
 
 }
 
